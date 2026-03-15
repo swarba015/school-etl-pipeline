@@ -19,4 +19,4 @@ def test_validate_fails_on_nulls():
 
 def test_validate_passes_clean_data():
     df = pd.DataFrame({'student_id': [1, 2], 'name': ['John', 'Sara']})
-    validate(df, "test")  # should not raise
+    validate(df, "test") 
