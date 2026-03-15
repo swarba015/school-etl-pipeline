@@ -1,4 +1,3 @@
-# etl_pipeline.py — your interview project
 import pandas as pd
 import logging
 from sqlalchemy import create_engine
